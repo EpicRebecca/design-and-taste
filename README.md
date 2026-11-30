@@ -1,8 +1,12 @@
-# 🎨 Design & Taste
+<img src="./design.png" alt="Design & Taste" width="100%">
+<p align="center">
+  <em>Curated by Rebecca Orlov, founder of Epic Playdate.</em>
+</p>
 
-*Curated by Rebecca Orlov, founder of Epic Playdate.*
+<p align="center">
+  A growing collection of resources exploring design, typography, visual communication and digital experiences. For creative minds, not just coders.
+</p>
 
-A growing collection of resources exploring design, typography, visual communication and digital experiences. For creative minds, not just coders.
 
 ## Design Intelligence
 
